@@ -1,0 +1,6 @@
+{
+  "name": "빅포클럽 (Big Paw Club)",
+  "description": "중대형견 전문 교육·호텔링·옥상 정원 서비스를 제공하는 빅포클럽의 공식 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
